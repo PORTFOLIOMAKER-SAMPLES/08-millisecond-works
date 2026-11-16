@@ -105,7 +105,7 @@ button{font:inherit;color:inherit}
 .wf-mq__set{display:flex;align-items:center}
 .wf-mq__txt{font-size:var(--mq-size, 2.6em);font-weight:800;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
 .wf-mq__sep{font-size:calc(var(--mq-size, 2.6em) * .62);font-style:normal;color:var(--wf-accent);padding:0 .35em}
-.wf-mq.is-outline .wf-mq__txt{color:transparent;-webkit-text-stroke:1.5px currentColor}
+.wf-mq.is-outline .wf-mq__txt{-webkit-text-fill-color:transparent;-webkit-text-stroke:1.5px currentColor}
 .wf-mq.is-pausable:hover .wf-mq__track{animation-play-state:paused}
 @media (prefers-reduced-motion: reduce){.wf-mq__track{animation:none}.wf-mq__set[aria-hidden]{display:none}}
 .wf-cta{position:relative;display:flex;flex-direction:column;gap:12px;width:100%;max-width:var(--wf-max);margin:0 auto;justify-content:center;border-radius:inherit}
@@ -632,6 +632,7 @@ button{font:inherit;color:inherit}
 .wf-bcard__face{position:absolute;top:0;right:0;bottom:0;left:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:inherit;overflow:hidden;background:inherit}
 .wf-bcard.is-2face .wf-bcard__face{background:var(--bc-face-bg, var(--wf-surface))}
 .wf-bcard__face--back{transform:rotateY(180deg)}
+.wf-bcard.is-2face .wf-bcard__face--back{background:color-mix(in srgb,var(--bc-face-bg, var(--wf-surface)) 84%,var(--bc-accent, var(--wf-accent)));box-shadow:inset 0 5px 0 var(--bc-accent, var(--wf-accent))}
 .wf-bcard__face--back .wf-bcard__tagline{display:block;grid-column:1 / -1;grid-row:1;align-self:start}
 .wf-bcard__in--back .wf-bcard__info{grid-row:2}
 .wf-bcardbox{width:100%;margin:0 auto;border-radius:inherit}
